@@ -4,7 +4,7 @@ Si es un delito, ya que el mal uso de dicha información obtenida, o publicada s
 
 2) Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿Qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
 
-Es un delito por que es una acción, típica, antijuridica y culpable tipificada en la Ley 25.326 de PROTECCION DE LOS DATOS PERSONALES.*
+Es un delito por que es una acción, típica, antijuridica y culpable tipificada en la Ley 25.326 de Proteccion de datos personales.
 
 3) Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿Dónde podrías denunciarlos y por qué?
 
